@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 32: Radio Buttons and Checkboxes</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        fieldset { border: 2px solid teal; margin-bottom: 15px; }
+        legend { font-weight: bold; }
+        label { display: block; padding: 6px; }
+        input:checked + span { color: darkgreen; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Club preferences</h1>
+    <form>
+        <fieldset>
+            <legend>Choose one session</legend>
+            <label><input type="radio" name="time"> <span>Morning</span></label>
+            <label><input type="radio" name="time"> <span>Evening</span></label>
+        </fieldset>
+        <fieldset>
+            <legend>Choose any activities</legend>
+            <label><input type="checkbox"> <span>Coding</span></label>
+            <label><input type="checkbox"> <span>Photography</span></label>
+        </fieldset>
+        <button type="reset">Clear choices</button>
+    </form>
+</body>
+</html>
