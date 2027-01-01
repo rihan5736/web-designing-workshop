@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 30: Table Borders and Striped Rows</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid gray; padding: 8px; text-align: left; }
+        th { background: navy; color: white; }
+        tbody tr:nth-child(even) { background: aliceblue; }
+    </style>
+</head>
+<body>
+    <h1>Class test marks</h1>
+    <table>
+        <thead>
+            <tr><th>Subject</th><th>Marks out of 20</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Maths</td><td>17</td></tr>
+            <tr><td>Electronics</td><td>16</td></tr>
+            <tr><td>Web design</td><td>19</td></tr>
+        </tbody>
+    </table>
+</body>
+</html>
