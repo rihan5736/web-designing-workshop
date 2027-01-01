@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 33: Feedback Form with Dropdown</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        select, textarea { display: block; width: 100%; box-sizing: border-box; padding: 8px; margin: 8px 0 16px; }
+        textarea { resize: vertical; }
+        button { background: navy; color: white; padding: 10px; border: none; }
+        #thanks { display: none; }
+        #thanks:target { display: block; color: darkgreen; }
+    </style>
+</head>
+<body>
+    <h1>Workshop feedback</h1>
+    <form action="#thanks">
+        <label for="rating">Rate the workshop</label>
+        <select id="rating" required>
+            <option value="">Select a rating</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Needs improvement</option>
+        </select>
+        <label for="feedback">Your suggestion</label>
+        <textarea id="feedback" rows="4" required></textarea>
+        <button>Submit demo</button>
+    </form>
+    <p id="thanks">Thank you! This sample form does not store responses.</p>
+</body>
+</html>
