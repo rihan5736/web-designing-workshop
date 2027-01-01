@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 31: Styling Form Inputs</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        label { display: block; margin: 12px 0 5px; }
+        input { width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid gray; }
+        input:focus { outline: 2px solid teal; }
+        button { margin-top: 14px; padding: 8px 16px; }
+    </style>
+</head>
+<body>
+    <h1>Library membership</h1>
+    <p>Practice form. Use sample details only.</p>
+    <form action="#result">
+        <label for="student">Student name</label>
+        <input id="student" placeholder="Enter a name" required>
+        <label for="roll">Roll number</label>
+        <input id="roll" type="number" min="1" required>
+        <button>Check details</button>
+    </form>
+    <p id="result">Valid entries reload the demo. No data is saved.</p>
+</body>
+</html>
