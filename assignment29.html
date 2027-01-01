@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 29: Simple Navigation Bar</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        nav { background: navy; }
+        nav a { display: inline-block; padding: 12px; color: white; text-decoration: none; }
+        nav a:hover { background: teal; }
+        section:target { background: lightyellow; }
+    </style>
+</head>
+<body>
+    <h1>College club</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#join">Join</a>
+    </nav>
+    <section id="about"><h2>About</h2><p>We practise coding together.</p></section>
+    <section id="events"><h2>Events</h2><p>Friday quiz at 2 pm.</p></section>
+    <section id="join"><h2>Join</h2><p>Visit the computer lab after class.</p></section>
+</body>
+</html>
