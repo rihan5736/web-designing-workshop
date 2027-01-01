@@ -1,0 +1,106 @@
+* {box-sizing:border-box}
+body {margin:auto; width:92%; max-width:1140px; font:16px Arial,sans-serif; color:#19191d}
+button, input, nav label {font:inherit; color:inherit}
+button, nav label, summary {cursor:pointer}
+button, nav label {border:1px solid #dedede; border-radius:24px; padding:10px 17px; background:white; font-size:14px}
+button:hover, nav label:hover {border-color:#ea571d}
+a {color:inherit; text-decoration:none}
+header, .row, #cart, nav {display:flex; align-items:center; gap:10px}
+header, .row {justify-content:space-between}
+header {padding:22px 0}
+.logo {font-size:27px; font-weight:800; letter-spacing:-1.4px}
+.mark {color:#f45212; letter-spacing:-3px; margin-right:5px}
+.dark, #cart {background:#19191d; color:white; border:none}
+.dark {display:inline-block; border-radius:30px; padding:14px 22px; font-size:15px; font-weight:bold}
+.dark:hover, .add:hover {background:#c73b00; color:white}
+.hero {display:flex; align-items:center; justify-content:space-between; padding:0 10% 0 6%; border-radius:24px; background:linear-gradient(115deg,#ffebe0,#ffb482); overflow:hidden}
+.hero strong {letter-spacing:2px; font-size:12px}
+h1 {font-size:clamp(44px,6.8vw,86px); margin:12px 0 0; letter-spacing:-.065em}
+.hero p {margin:6px 0 24px; font-size:18px}
+.photo {background-image:url(images/products.png); background-size:300% 300%; aspect-ratio:1; mix-blend-mode:multiply}
+.p0 {background-position:0 0}
+.p1 {background-position:50% 0}
+.p2 {background-position:100% 0}
+.p3 {background-position:0 50%}
+.p4 {background-position:50% 50%}
+.p5 {background-position:100% 50%}
+.p6 {background-position:0 100%}
+.p7 {background-position:50% 100%}
+.p8 {background-position:100% 100%}
+.hero .photo {width:36%; transform:rotate(10deg); filter:brightness(1.09)}
+#shop {margin:36px auto}
+h2 {font-size:30px; letter-spacing:-1px; margin:0}
+nav {margin:18px 0 24px; flex-wrap:wrap}
+.grid {display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+article {padding:16px; border:1px solid #e6e6e6; border-radius:20px; display:flex; flex-direction:column; scroll-margin:20px}
+article:target {border-color:#ff6429}
+article .photo {width:75%; margin:0 auto 16px; border-radius:16px}
+small, s, details, footer {color:#646467}
+h3 {margin:7px 0; font-size:22px; letter-spacing:-.6px}
+details {font-size:14px; line-height:1.5; margin-bottom:18px}
+article .row {margin-top:auto}
+s {font-size:13px}
+.add {background:#fff0e6; color:#9d3100; border:none; font-weight:bold}
+footer {padding:26px 0; border-top:1px solid #eee; font-size:14px}
+.line {border-bottom:1px solid #ddd}
+form input {display:block; width:100%; margin:6px 0 16px; padding:10px; border:1px solid #ccc; border-radius:8px}
+@media(max-width:900px) {
+  .grid {grid-template-columns:repeat(2,1fr)}
+  .hero {padding:24px 5%}
+}
+@media(max-width:620px) {
+  header {flex-wrap:wrap; padding:14px 0}
+  .hero {padding:24px 4%}
+  .hero strong {font-size:9px; letter-spacing:1px}
+  h1 {font-size:9vw}
+  .hero p {font-size:13px; max-width:145px; margin-bottom:16px}
+  .hero .photo {width:42%}
+  .dark, nav label {padding:10px 12px; font-size:13px}
+  h2 {font-size:23px}
+  nav, .grid {gap:8px}
+  article {padding:9px}
+  article .photo {width:100%}
+  article .row {flex-wrap:wrap}
+  .add {width:100%}
+  small {font-size:11px; min-height:26px}
+  h3 {font-size:18px}
+  #shop {margin-top:24px}
+}
+@media(max-width:350px) {.grid {grid-template-columns:1fr}}
+
+/* A checked radio button selects the visible category. */
+#cart {padding:12px 18px; border-radius:28px}
+nav input {position:absolute; opacity:0; width:1px; height:1px}
+nav label:has(:checked) {background:#19191d; color:white}
+nav label:focus-within {outline:2px solid #eb5812}
+#shop:has(#cat1:checked) article:not([data-category="Headphones"]) {display:none}
+#shop:has(#cat2:checked) article:not([data-category="Earbuds"]) {display:none}
+#shop:has(#cat3:checked) article:not([data-category="Speakers"]) {display:none}
+#shop:has(#cat4:checked) article:not([data-category="Microphones"]) {display:none}
+
+/* Each checkbox controls one matching cart row. */
+.add {padding:10px 12px; text-align:center; border-radius:24px; font-size:14px; cursor:pointer}
+.add input {accent-color:#d04408; vertical-align:middle}
+.add:has(:checked) {background:#d9f4dd; color:#174827}
+.add:has(:checked) span, .add strong {display:none}
+.add:has(:checked) strong {display:inline}
+#bag {padding:22px; margin-bottom:32px; border-radius:20px; background:#faf6f2; counter-reset:total}
+.line, .checkout {display:none}
+.line {padding:14px 0; align-items:center; gap:12px; flex-wrap:wrap}
+.line label {color:#9d3100; cursor:pointer; text-decoration:underline}
+.line b {margin-right:auto}
+.line .photo {width:56px}
+main:has(.add input:checked) .empty {display:none}
+main:has(.add input:checked) .checkout {display:block}
+.checkout {max-width:480px; margin:22px auto 0}
+.checkout summary {font-size:16px; font-weight:bold}
+.total::after {content:"₹" counter(total)}
+main:has(#pick0:checked) #line0 {display:flex; counter-increment:total 3499}
+main:has(#pick1:checked) #line1 {display:flex; counter-increment:total 1499}
+main:has(#pick2:checked) #line2 {display:flex; counter-increment:total 2199}
+main:has(#pick3:checked) #line3 {display:flex; counter-increment:total 4499}
+main:has(#pick4:checked) #line4 {display:flex; counter-increment:total 1799}
+main:has(#pick5:checked) #line5 {display:flex; counter-increment:total 999}
+main:has(#pick6:checked) #line6 {display:flex; counter-increment:total 2999}
+main:has(#pick7:checked) #line7 {display:flex; counter-increment:total 5499}
+main:has(#pick8:checked) #line8 {display:flex; counter-increment:total 2499}
