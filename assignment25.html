@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 25: CSS Box Model</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        div { width: 180px; padding: 15px; border: 5px solid steelblue; margin-bottom: 15px; }
+        .normal { box-sizing: content-box; }
+        .fixed { box-sizing: border-box; }
+    </style>
+</head>
+<body>
+    <h1>Box width comparison</h1>
+    <div class="normal">Content box<br>180 + 30 + 10 = 220 px</div>
+    <div class="fixed">Border box<br>Total width = 180 px</div>
+</body>
+</html>
