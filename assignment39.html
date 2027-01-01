@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 39: Basic Media Query</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 30px auto; padding: 0 16px; }
+        article { padding: 20px; background: lavender; border-left: 5px solid purple; }
+        @media (max-width: 500px) {
+            h1 { font-size: 24px; }
+            article { background: honeydew; border-color: green; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive notice</h1>
+    <article>
+        <h2>Library hours</h2>
+        <p>Monday to Friday, 9 am to 5 pm.</p>
+    </article>
+    <p>Reduce the window width to 500 pixels or less to see the change.</p>
+</body>
+</html>
